@@ -1,0 +1,10 @@
+{
+  "name": "The Cutting Board",
+  "short_name": "Cutting Board",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f7f3e9",
+  "theme_color": "#24372c",
+  "description": "Your cookbook, meal planner and kitchen companion.",
+  "icons": []
+}
